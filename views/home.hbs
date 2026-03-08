@@ -1,0 +1,15 @@
+<h1> BMI Calculator </h1>
+<h2> Enter your data below </h2>
+
+<form action="/bmical" method="POST">
+    <p>
+        <label for="height"> Height in meters: </label>
+        <input type="number" name="height" id="height" step="0.01" placeholder="1.80m" required>
+    </p>
+    <p>
+        <label for="weight"> Weight in kilograms: </label>
+        <input type="number" name="weight" id="weight" step="0.1" placeholder="75kg" required>
+    </p>
+
+    <button type="submit"> Calculate BMI </button>
+</form>
